@@ -1,4 +1,4 @@
-# Proyecto Hackaton 2026
+# Proyecto Hackatón 2026
 Proyecto del equipo **eciExploit** para la Hackatón de Hardware 2026, organizada por la Comisión de Estudiantes de Computación (ComCom) del Departamento de Computación de la Facultad de Ciencias Exactas y Naturales de la UBA. Quedó en **cuarto lugar** entre 20 equipos.
  
 ## ¿Qué es?
